@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Construction Result</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<h1>Construction Analysis</h1>
+
+<p>Area : {{area}} sq yards</p>
+<p>Floors : {{floors}}</p>
+<p>Bedrooms : {{bedrooms}}</p>
+<p>Bathrooms : {{bathrooms}}</p>
+<p>Style : {{style}}</p>
+
+<hr>
+
+<h2>Construction Estimation</h2>
+
+<p>Workers Required : {{workers}}</p>
+<p>Estimated Days : {{days}}</p>
+<p>Estimated Cost : ₹ {{cost}}</p>
+
+<hr>
+
+<h2>Suggested Building Designs</h2>
+
+<img src="https://source.unsplash.com/600x400/?modern-house">
+<img src="https://source.unsplash.com/600x400/?luxury-villa">
+<img src="https://source.unsplash.com/600x400/?duplex-house">
+
+</body>
+
+</html>

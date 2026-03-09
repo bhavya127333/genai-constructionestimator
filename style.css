@@ -1,0 +1,194 @@
+body{
+margin:0;
+font-family:Arial;
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+}
+
+/* LOGIN PAGE */
+
+.login-page{
+
+background-image:url("../images/construction1.jpg");
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.login-box{
+
+width:400px;
+padding:40px;
+background:rgba(255,255,255,0.9);
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+text-align:center;
+
+} 
+ gallery {
+
+margin-top:50px;
+text-align:center;
+
+}
+
+.gallery-container {
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+margin-top:20px;
+}
+
+.gallery-container  img{
+width:100%;
+border-radius:10px;
+box-shadow:0px 4px 15px rgba(0,0,0,0.3);
+}
+
+input{
+
+width:90%;
+padding:12px;
+margin:10px;
+border-radius:5px;
+border:1px solid #ccc;
+
+}
+
+button{
+
+padding:12px 25px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#1e40af;
+
+}
+
+/* ENROLL PAGE */
+
+.enroll-page{
+
+background-image:url("../images/construction2.jpg");
+background-size:cover;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.enroll-box{
+
+width:500px;
+padding:40px;
+background:rgba(255,255,255,0.9);
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+
+}
+
+/* DASHBOARD */
+
+.hero{
+
+background-image:url("../images/construction3.jpg");
+background-size:cover;
+color:white;
+padding:120px;
+text-align:center;
+
+} 
+/* NAVBAR */
+
+.navbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#1f2937;
+color:white;
+
+}
+
+.nav-links a{
+
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+
+/* HERO SECTION */
+
+.hero{
+
+background-image:url("../images/construction4.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+padding:120px;
+text-align:center;
+
+}
+
+
+/* DASHBOARD CARDS */
+
+.dashboard{
+
+display:flex;
+justify-content:center;
+gap:40px;
+padding:50px;
+
+}
+
+.card{
+
+width:300px;
+background:white;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+padding:20px;
+text-align:center;
+
+}
+
+.card img{
+
+width:100%;
+border-radius:10px;
+
+}
+
+.btn{
+
+display:inline-block;
+margin-top:10px;
+padding:10px 20px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:5px;
+
+}
+
+.btn:hover{
+
+background:#1e40af;
+
+}

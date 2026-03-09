@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Building Enrollment</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body class="enroll-page">
+
+<div class="enroll-box">
+
+<h2>Enter Building Details</h2>
+
+<form action="/generate" method="POST">
+
+<label>Plot Area (sq yards)</label>
+<input type="number" name="area" required>
+
+<label>Floors</label>
+<input type="number" name="floors" required>
+
+<label>Bedrooms</label>
+<input type="number" name="bedrooms" required>
+
+<label>Bathrooms</label>
+<input type="number" name="bathrooms" required>
+
+<label>Building Style</label>
+
+<select name="style">
+
+<option>Modern</option>
+<option>Villa</option>
+<option>Duplex</option>
+<option>Traditional</option>
+
+</select>
+
+<br><br>
+
+<button type="submit">Generate Building Plan</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
